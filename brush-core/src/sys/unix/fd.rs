@@ -5,7 +5,7 @@ use std::os::fd::RawFd;
 use crate::{ShellFd, error, openfiles};
 
 cfg_if::cfg_if! {
-    if #[cfg(target_os = "linux")] {
+    if #[cfg(any(target_os = "linux", target_os = "runixos"))] {
         const FD_DIR_PATH: &str = "/proc/self/fd";
     } else if #[cfg(any(
             target_os = "freebsd",
@@ -30,6 +30,7 @@ cfg_if::cfg_if! {
 #[cfg(any(
     target_os = "freebsd",
     target_os = "linux",
+    target_os = "runixos",
     target_os = "macos",
     target_os = "netbsd",
     target_os = "openbsd"

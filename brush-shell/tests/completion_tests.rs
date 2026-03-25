@@ -1,7 +1,7 @@
 //! Completion integration tests for brush shell.
 
 // For now, only compile this for Linux.
-#![cfg(target_os = "linux")]
+#![cfg(any(target_os = "linux", target_os = "runixos"))]
 #![cfg(test)]
 #![allow(clippy::panic_in_result_fn)]
 
