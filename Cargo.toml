@@ -129,3 +129,5 @@ getrandom_04 = { package = "getrandom", path = "patches/getrandom-v04" }
 nix_031 = { package = "nix", path = "patches/nix-v031" }
 uzers = { git = "https://github.com/renhiyama/uzers-rs", branch = "runixos" }
 procfs = { git = "https://github.com/renhiyama/procfs", branch = "runixos" }
+rlimit = { git = "https://github.com/renhiyama/rlimit", branch = "runixos" }
+tokio = { git = "https://github.com/renhiyama/tokio", branch = "runixos" }
