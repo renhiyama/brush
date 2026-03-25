@@ -125,3 +125,4 @@ rustix = { git = "https://github.com/renhiyama/rustix" }
 mio = { git = "https://github.com/renhiyama/mio" }
 socket2 = { git = "https://github.com/renhiyama/socket2" }
 signal-hook = { git = "https://github.com/renhiyama/signal-hook" }
+getrandom = { git = "https://github.com/renhiyama/getrandom", branch = "runixos" }
